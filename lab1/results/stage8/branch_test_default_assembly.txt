@@ -1,0 +1,21 @@
+0000000000001740 <accumulate(std::vector<unsigned char, std::allocator<unsigned char> > const&, std::vector<unsigned int, std::allocator<unsigned int> > const&, unsigned long)>:
+    1740:	f3 0f 1e fa          	endbr64
+    1744:	48 8b 4f 08          	mov    0x8(%rdi),%rcx
+    1748:	48 89 d0             	mov    %rdx,%rax
+    174b:	48 8b 17             	mov    (%rdi),%rdx
+    174e:	48 89 cf             	mov    %rcx,%rdi
+    1751:	48 29 d7             	sub    %rdx,%rdi
+    1754:	48 39 d1             	cmp    %rdx,%rcx
+    1757:	74 20                	je     1779 <accumulate(std::vector<unsigned char, std::allocator<unsigned char> > const&, std::vector<unsigned int, std::allocator<unsigned int> > const&, unsigned long)+0x39>
+    1759:	31 c9                	xor    %ecx,%ecx
+    175b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+    1760:	80 3c 0a 00          	cmpb   $0x0,(%rdx,%rcx,1)
+    1764:	74 0a                	je     1770 <accumulate(std::vector<unsigned char, std::allocator<unsigned char> > const&, std::vector<unsigned int, std::allocator<unsigned int> > const&, unsigned long)+0x30>
+    1766:	4c 8b 06             	mov    (%rsi),%r8
+    1769:	45 8b 04 88          	mov    (%r8,%rcx,4),%r8d
+    176d:	4c 01 c0             	add    %r8,%rax
+    1770:	48 83 c1 01          	add    $0x1,%rcx
+    1774:	48 39 f9             	cmp    %rdi,%rcx
+    1777:	72 e7                	jb     1760 <accumulate(std::vector<unsigned char, std::allocator<unsigned char> > const&, std::vector<unsigned int, std::allocator<unsigned int> > const&, unsigned long)+0x20>
+    1779:	c3                   	ret
+    177a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
