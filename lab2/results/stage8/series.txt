@@ -1,0 +1,101 @@
+N=1024, B=32
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0013098 ms, end_to_end=0.0013098 ms
+student: mean operation=0.0311127 ms, end_to_end=0.0512586 ms
+thrust: mean operation=0.0346109 ms, end_to_end=0.0470634 ms
+N=1024, B=64
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0013039 ms, end_to_end=0.0013039 ms
+student: mean operation=0.0259413 ms, end_to_end=0.0443482 ms
+thrust: mean operation=0.0300282 ms, end_to_end=0.0403502 ms
+N=1024, B=128
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0013031 ms, end_to_end=0.0013031 ms
+student: mean operation=0.025493 ms, end_to_end=0.0435427 ms
+thrust: mean operation=0.0310292 ms, end_to_end=0.041309 ms
+N=1024, B=256
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.001304 ms, end_to_end=0.001304 ms
+student: mean operation=0.0254277 ms, end_to_end=0.0436478 ms
+thrust: mean operation=0.0325004 ms, end_to_end=0.0430365 ms
+N=1024, B=512
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0013046 ms, end_to_end=0.0013046 ms
+student: mean operation=0.0260486 ms, end_to_end=0.0452529 ms
+thrust: mean operation=0.0292672 ms, end_to_end=0.0396071 ms
+N=16384, B=32
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0205066 ms, end_to_end=0.0205066 ms
+student: mean operation=0.0261501 ms, end_to_end=0.0687616 ms
+thrust: mean operation=0.0364792 ms, end_to_end=0.0731641 ms
+N=16384, B=64
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.020505 ms, end_to_end=0.020505 ms
+student: mean operation=0.0283392 ms, end_to_end=0.0746561 ms
+thrust: mean operation=0.0371791 ms, end_to_end=0.0725642 ms
+N=16384, B=128
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0205046 ms, end_to_end=0.0205046 ms
+student: mean operation=0.0243686 ms, end_to_end=0.0679865 ms
+thrust: mean operation=0.0349643 ms, end_to_end=0.0704264 ms
+N=16384, B=256
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0209165 ms, end_to_end=0.0209165 ms
+student: mean operation=0.0262324 ms, end_to_end=0.0698909 ms
+thrust: mean operation=0.0363362 ms, end_to_end=0.0739314 ms
+N=16384, B=512
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0276405 ms, end_to_end=0.0276405 ms
+student: mean operation=0.0340054 ms, end_to_end=0.0824092 ms
+thrust: mean operation=0.0452499 ms, end_to_end=0.0837763 ms
+N=65536, B=32
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0829814 ms, end_to_end=0.0829814 ms
+student: mean operation=0.04435 ms, end_to_end=0.150015 ms
+thrust: mean operation=0.0536666 ms, end_to_end=0.147624 ms
+N=65536, B=64
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.086194 ms, end_to_end=0.086194 ms
+student: mean operation=0.0414179 ms, end_to_end=0.145433 ms
+thrust: mean operation=0.0545866 ms, end_to_end=0.15021 ms
+N=65536, B=128
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.085835 ms, end_to_end=0.085835 ms
+student: mean operation=0.0431774 ms, end_to_end=0.146773 ms
+thrust: mean operation=0.0541186 ms, end_to_end=0.145117 ms
+N=65536, B=256
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0838173 ms, end_to_end=0.0838173 ms
+student: mean operation=0.0402271 ms, end_to_end=0.141936 ms
+thrust: mean operation=0.0545968 ms, end_to_end=0.144722 ms
+N=65536, B=512
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=0.0829422 ms, end_to_end=0.0829422 ms
+student: mean operation=0.0399111 ms, end_to_end=0.144555 ms
+thrust: mean operation=0.052712 ms, end_to_end=0.144268 ms
+N=1048576, B=32
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=1.75161 ms, end_to_end=1.75161 ms
+student: mean operation=0.118301 ms, end_to_end=1.19582 ms
+thrust: mean operation=0.0781141 ms, end_to_end=1.16341 ms
+N=1048576, B=64
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=1.35446 ms, end_to_end=1.35446 ms
+student: mean operation=0.0819948 ms, end_to_end=1.01398 ms
+thrust: mean operation=0.0575641 ms, end_to_end=0.991138 ms
+N=1048576, B=128
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=1.34814 ms, end_to_end=1.34814 ms
+student: mean operation=0.0793718 ms, end_to_end=1.00533 ms
+thrust: mean operation=0.0587047 ms, end_to_end=0.98865 ms
+N=1048576, B=256
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=1.33848 ms, end_to_end=1.33848 ms
+student: mean operation=0.0873221 ms, end_to_end=1.02055 ms
+thrust: mean operation=0.0631021 ms, end_to_end=0.973999 ms
+N=1048576, B=512
+reduce: correctness OK; 30 measured rows -> results/series.csv
+cpu: mean operation=1.35387 ms, end_to_end=1.35387 ms
+student: mean operation=0.0967549 ms, end_to_end=1.01788 ms
+thrust: mean operation=0.0586858 ms, end_to_end=0.969127 ms
+Series completed: results/series.csv

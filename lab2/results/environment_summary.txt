@@ -1,0 +1,21 @@
+Operating system:
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+Kernel:
+6.6.122+
+CPU:
+Architecture:                            x86_64
+CPU(s):                                  2
+Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      1
+GPU:
+GPU 0: Tesla T4
+compute capability: 7.5
+CMAKE_CUDA_ARCHITECTURES=75
+memory MiB: 14912
+max threads/block: 1024
+Compiler and tools:
+Cuda compilation tools, release 13.0, V13.0.88
+cmake version 3.31.10
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Python 3.13.15

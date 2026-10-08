@@ -1,0 +1,7 @@
+[ 16%] Building CUDA object CMakeFiles/bench_reduce.dir/benchmark/bench.cu.o
+[ 33%] Building CUDA object CMakeFiles/test_reduce.dir/gtest/test_algorithm.cu.o
+[ 50%] Linking CUDA executable benchmark/bench_reduce
+[ 50%] Built target bench_reduce
+[ 83%] Built target device_info
+[100%] Linking CXX executable gtest/test_reduce
+[100%] Built target test_reduce

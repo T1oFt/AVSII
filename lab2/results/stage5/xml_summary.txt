@@ -1,0 +1,10 @@
+Stage 5: full verification (XML report)
+CPU.KnownExample: PASSED
+CPU.RejectsCorruptedResult: PASSED
+Reference.MatchesCPU: PASSED
+Student.KnownExample: PASSED
+Student.BoundariesAndBlocks: PASSED
+Student.PatternsAndUnequalInputs: PASSED
+Student.LargeInput: PASSED
+Total: 7 tests; failures=0; errors=0
+XML saved: results/tests.xml

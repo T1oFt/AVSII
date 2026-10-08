@@ -1,0 +1,12 @@
+Stage 9: measured practical speedup, B=256
+N          Student   Thrust
+1024       0.030x    0.032x
+16384      0.299x    0.288x
+65536      0.590x    0.569x
+1048576    1.319x    1.363x
+Best measured Student B (end-to-end):
+N=1024: B=512
+N=16384: B=128
+N=65536: B=256
+N=1048576: B=128
+750 measurements; valid=1; max_abs_error=0

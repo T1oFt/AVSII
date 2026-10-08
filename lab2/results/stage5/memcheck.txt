@@ -1,0 +1,15 @@
+========= COMPUTE-SANITIZER
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Student.KnownExample
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Student
+[ RUN      ] Student.KnownExample
+[       OK ] Student.KnownExample (346 ms)
+[----------] 1 test from Student (346 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (346 ms total)
+[  PASSED  ] 1 test.
+========= LEAK SUMMARY: 0 bytes leaked in 0 allocations
+========= ERROR SUMMARY: 0 errors

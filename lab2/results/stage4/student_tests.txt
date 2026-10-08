@@ -1,0 +1,18 @@
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Student.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from Student
+[ RUN      ] Student.KnownExample
+[       OK ] Student.KnownExample (322 ms)
+[ RUN      ] Student.BoundariesAndBlocks
+[       OK ] Student.BoundariesAndBlocks (10 ms)
+[ RUN      ] Student.PatternsAndUnequalInputs
+[       OK ] Student.PatternsAndUnequalInputs (0 ms)
+[ RUN      ] Student.LargeInput
+[       OK ] Student.LargeInput (39 ms)
+[----------] 4 tests from Student (373 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (373 ms total)
+[  PASSED  ] 4 tests.

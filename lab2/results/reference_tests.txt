@@ -1,0 +1,19 @@
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = CPU.*:Reference.*
+[==========] Running 3 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from CPU
+[ RUN      ] CPU.KnownExample
+[       OK ] CPU.KnownExample (0 ms)
+[ RUN      ] CPU.RejectsCorruptedResult
+[       OK ] CPU.RejectsCorruptedResult (0 ms)
+[----------] 2 tests from CPU (0 ms total)
+
+[----------] 1 test from Reference
+[ RUN      ] Reference.MatchesCPU
+[       OK ] Reference.MatchesCPU (293 ms)
+[----------] 1 test from Reference (293 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 2 test suites ran. (294 ms total)
+[  PASSED  ] 3 tests.

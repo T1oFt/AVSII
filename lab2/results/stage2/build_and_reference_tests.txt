@@ -1,0 +1,63 @@
+Selecting previously unselected package googletest.
+(Reading database ... 127332 files and directories currently installed.)
+Preparing to unpack .../googletest_1.14.0-1_all.deb ...
+Unpacking googletest (1.14.0-1) ...
+Selecting previously unselected package libgtest-dev:amd64.
+Preparing to unpack .../libgtest-dev_1.14.0-1_amd64.deb ...
+Unpacking libgtest-dev:amd64 (1.14.0-1) ...
+Setting up googletest (1.14.0-1) ...
+Setting up libgtest-dev:amd64 (1.14.0-1) ...
+GPU 0: Tesla T4
+compute capability: 7.5
+CMAKE_CUDA_ARCHITECTURES=75
+memory MiB: 14912
+max threads/block: 1024
+-- The CXX compiler identification is GNU 13.3.0
+-- The CUDA compiler identification is NVIDIA 13.0.88 with host compiler GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include;/usr/local/cuda/targets/x86_64-linux/include/cccl (found version "13.0.88")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found GTest: /usr/lib/x86_64-linux-gnu/cmake/GTest/GTestConfig.cmake (found version "1.14.0")
+-- Algorithm: reduce; CUDA architectures: 75
+-- Configuring done (3.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /content/lab2/src/build
+[ 33%] Building CUDA object CMakeFiles/bench_reduce.dir/benchmark/bench.cu.o
+[ 33%] Building CUDA object CMakeFiles/test_reduce.dir/gtest/test_algorithm.cu.o
+[ 50%] Linking CUDA executable benchmark/bench_reduce
+[ 50%] Built target bench_reduce
+[ 66%] Building CUDA object CMakeFiles/device_info.dir/tools/device_info.cu.o
+[ 83%] Linking CXX executable gtest/test_reduce
+[ 83%] Built target test_reduce
+[100%] Linking CUDA executable tools/device_info
+[100%] Built target device_info
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = CPU.*:Reference.*
+[==========] Running 3 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from CPU
+[ RUN      ] CPU.KnownExample
+[       OK ] CPU.KnownExample (0 ms)
+[ RUN      ] CPU.RejectsCorruptedResult
+[       OK ] CPU.RejectsCorruptedResult (0 ms)
+[----------] 2 tests from CPU (0 ms total)
+
+[----------] 1 test from Reference
+[ RUN      ] Reference.MatchesCPU
+[       OK ] Reference.MatchesCPU (293 ms)
+[----------] 1 test from Reference (293 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 2 test suites ran. (294 ms total)
+[  PASSED  ] 3 tests.

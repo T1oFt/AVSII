@@ -1,0 +1,29 @@
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 7 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from CPU
+[ RUN      ] CPU.KnownExample
+[       OK ] CPU.KnownExample (0 ms)
+[ RUN      ] CPU.RejectsCorruptedResult
+[       OK ] CPU.RejectsCorruptedResult (0 ms)
+[----------] 2 tests from CPU (0 ms total)
+
+[----------] 1 test from Reference
+[ RUN      ] Reference.MatchesCPU
+[       OK ] Reference.MatchesCPU (289 ms)
+[----------] 1 test from Reference (289 ms total)
+
+[----------] 4 tests from Student
+[ RUN      ] Student.KnownExample
+[       OK ] Student.KnownExample (0 ms)
+[ RUN      ] Student.BoundariesAndBlocks
+[       OK ] Student.BoundariesAndBlocks (6 ms)
+[ RUN      ] Student.PatternsAndUnequalInputs
+[       OK ] Student.PatternsAndUnequalInputs (0 ms)
+[ RUN      ] Student.LargeInput
+[       OK ] Student.LargeInput (26 ms)
+[----------] 4 tests from Student (34 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 3 test suites ran. (323 ms total)
+[  PASSED  ] 7 tests.

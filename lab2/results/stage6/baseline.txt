@@ -1,0 +1,4 @@
+reduce: correctness OK; 30 measured rows -> results/baseline.csv
+cpu: mean operation=0.0859286 ms, end_to_end=0.0859286 ms
+student: mean operation=0.0351686 ms, end_to_end=0.136757 ms
+thrust: mean operation=0.0436276 ms, end_to_end=0.134093 ms

@@ -1,0 +1,14 @@
+Usage: ./build/benchmark/bench_reduce [options]
+Selected algorithm: reduce
+  --n N          input length (default 1048576; for merge: length A)
+  --n2 N         length B for merge (default: same as --n)
+  --threads B    32,64,128,256,512 (student only; default 256)
+  --repeat R     measured repetitions, 1..10000 (default 10)
+  --warmup W     warmups, 0..1000 (default 3)
+  --bins M       histogram bins, 1..65536 (default 256)
+  --seed S       deterministic input seed (default 42)
+  --pattern P    random; variant-specific: zeros/ones,
+                 one-segment/singletons, sorted/reverse, ties, one-bin
+  --impl I       all|reference|cpu|student|thrust (default all)
+  --csv PATH     append raw validated measurements to this CSV
+                 default: results/<algorithm>.csv

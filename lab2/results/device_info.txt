@@ -1,0 +1,5 @@
+GPU 0: Tesla T4
+compute capability: 7.5
+CMAKE_CUDA_ARCHITECTURES=75
+memory MiB: 14912
+max threads/block: 1024
